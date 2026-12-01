@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 354" role="img" aria-labelledby="title">
+<title id="title">syrup1435 — Notes in the making</title>
+<defs>
+ <linearGradient id="sky" x2="0.7" y2="1"><stop stop-color="#d6c599"/><stop offset="1" stop-color="#838662"/></linearGradient>
+ <pattern id="grain" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M.5 0v5" stroke="#393724" stroke-opacity=".09"/></pattern>
+ <clipPath id="cover"><rect x="645" y="24" width="411" height="306"/></clipPath>
+</defs>
+<rect width="1080" height="354" fill="#efeadf"/>
+<path d="M44 53h552M44 300h552" stroke="#a49a84"/>
+<text x="46" y="104" font-family="Georgia,serif" font-size="22" letter-spacing="5" fill="#424b31">DIGITAL NOTEBOOK</text>
+<text x="41" y="215" font-family="Georgia,serif" font-size="97" letter-spacing="-5" fill="#292820">syrup1435</text>
+<text x="48" y="264" font-family="Georgia,serif" font-size="26" font-style="italic" fill="#424b31">From a blank page.</text>
+<g clip-path="url(#cover)">
+ <rect x="645" y="24" width="411" height="306" fill="url(#sky)"/>
+ <rect x="645" y="24" width="411" height="306" fill="url(#grain)"/>
+ <circle cx="909" cy="132" r="74" fill="#e7c682"/>
+ <path d="M600 258Q713 105 850 244T1140 255v130H600Z" fill="#475238"/>
+ <path d="M600 348Q757 356 874 265T1140 174v213H600Z" fill="#293522"/>
+</g>
+</svg>
