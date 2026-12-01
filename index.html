@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#efeadf">
+<meta name="description" content="syrup1435 的數位手札，從一張空白頁開始。">
+<title>syrup1435｜數位手札</title>
+<style>
+:root{color-scheme:light;--paper:#efeadf;--ink:#292820;--olive:#424b31;--line:#aaa28f;--serif:Georgia,"Noto Serif TC","PMingLiU",serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.8 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.28em}
+a:hover{color:#6c461f}
+a:focus-visible{outline:2px solid currentColor;outline-offset:5px}
+.wrap{width:min(70rem,calc(100% - 3rem));margin:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.15rem 0;font-size:.875rem}
+header{border-bottom:1px solid var(--line)}
+.brand{font:bold 1.375rem var(--serif);text-decoration:none}
+.hero{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:clamp(2rem,6vw,6rem);padding:clamp(3rem,8vw,7rem) 0}
+.kicker{margin:0;font-size:.875rem;letter-spacing:.26em;color:var(--olive)}
+h1,h2{font-family:var(--serif);font-weight:400;line-height:1.12;margin:0}
+h1{font-size:clamp(3rem,8vw,7rem);letter-spacing:-.07em;margin:.2em 0}
+.intro{font-family:var(--serif);font-size:clamp(1.2rem,3vw,1.75rem);margin:0 0 1.5rem}
+.button{display:inline-block;padding:.65rem 1.15rem;background:var(--olive);color:#fff;text-decoration:none}
+.button:hover{background:#303822;color:#fff}
+.cover{position:relative;aspect-ratio:4/4.6;overflow:hidden;isolation:isolate;background:#afa27c;color:#24271c;margin:0}
+.cover::before{content:"";position:absolute;inset:0;z-index:-2;background:repeating-linear-gradient(90deg,#24271c12 0 1px,transparent 1px 5px),linear-gradient(155deg,#d7c89b,#9e9772 62%,#676e4c)}
+.sun{position:absolute;width:49%;aspect-ratio:1;border-radius:50%;top:13%;right:11%;background:#e7c682;z-index:-1}
+.hill{position:absolute;bottom:-20%;width:125%;height:68%;left:-40%;border-radius:55% 70% 0 0;background:#424b31;transform:rotate(16deg);z-index:-1}
+.hill+.hill{left:26%;bottom:-36%;background:#293522;transform:rotate(-25deg)}
+figcaption{position:absolute;bottom:7%;left:8%;right:8%;color:#fff5db;font:italic clamp(1.2rem,3vw,2rem) var(--serif)}
+.note{display:grid;grid-template-columns:1fr 1.5fr;gap:1.5rem;border-block:1px solid var(--line);padding:clamp(2rem,5vw,4rem) 0}
+h2{font-size:clamp(1.8rem,4vw,3rem)}
+.note p{margin:0 0 1rem;max-width:31rem}
+@media(max-width:42rem){.hero,.note{grid-template-columns:1fr}.cover{aspect-ratio:4/3}footer{flex-wrap:wrap}}
+</style>
+</head>
+<body id="top">
+<div class="wrap">
+<header><a class="brand" href="#top">syrup1435</a><nav aria-label="主要導覽"><a href="#about">關於這裡</a></nav></header>
+<main>
+<section class="hero" aria-labelledby="title">
+<div><p class="kicker">數位手札</p><h1 id="title">syrup1435</h1><p class="intro">從一張空白頁開始。</p><a class="button" href="#about">翻開手札</a></div>
+<figure class="cover"><div class="sun"></div><div class="hill"></div><div class="hill"></div><figcaption lang="en">Notes in the making</figcaption></figure>
+</section>
+<section class="note" id="about" aria-labelledby="about-title">
+<h2 id="about-title">關於這裡</h2>
+<div><p>你好，這裡是 syrup1435 的 GitHub 小角落。這本手札留了一些空白，給日後想記下的實驗、靈感，和慢慢成形的作品。</p><a href="https://github.com/syrup1435?tab=repositories">瀏覽 GitHub 儲存庫</a></div>
+</section>
+</main>
+<footer><span>syrup1435 · 數位手札</span><a href="https://github.com/syrup1435/syrup1435">查看頁面原始碼</a></footer>
+</div>
+</body>
+</html>
